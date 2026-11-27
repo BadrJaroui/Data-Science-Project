@@ -1,0 +1,9 @@
+# Python
+.venv
+__pychace__/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.vscode
