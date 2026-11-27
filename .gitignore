@@ -7,3 +7,6 @@ __pychace__/
 
 # IDE
 .vscode
+
+# Dataset
+datasets/
